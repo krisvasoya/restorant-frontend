@@ -1,73 +1,106 @@
-# React + TypeScript + Vite
+<div align="center">
+  <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?q=80&w=2070&auto=format&fit=crop" alt="L'ESSENCE Luxury Dining Preview" width="100%" style="border-radius: 12px; margin-bottom: 20px;" />
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+  <h1 align="center">L'ESSENCE</h1>
+  <p align="center">
+    <strong>A Symphony of Senses — Luxury Fine Dining Web Experience</strong>
+  </p>
+  <p align="center">
+    <img src="https://img.shields.io/badge/React-19.0-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+    <img src="https://img.shields.io/badge/Vite-6.0-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-4.0-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/Framer_Motion-12.0-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" />
+    <img src="https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  </p>
+</div>
 
-Currently, two official plugins are available:
+<br />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌟 Overview
 
-## React Compiler
+**L'ESSENCE** is a premium, high-fidelity frontend application built for a Michelin-star tier fine dining restaurant. It is designed to convey absolute luxury, featuring an obsidian dark-mode aesthetic, delicate gold accents, glassmorphism UI elements, and cinematic micro-animations.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The project is built with **React**, **Vite**, and **Tailwind CSS v4**, utilizing **Framer Motion** for liquid-smooth page transitions and interactions.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## ✨ Key Features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **Cinematic Aesthetics**: Obsidian dark backgrounds paired with sophisticated serif typography (`Noto Serif`) and elegant gold (`#f2ca50`) highlights.
+- **Fluid Animations**: Custom preloader, fluid page transitions, and smooth scroll reveals powered by Framer Motion.
+- **Glassmorphism Interface**: Semi-transparent, blur-backed navigation and UI panels for a modern, multi-layered feel.
+- **Custom Cursor**: A bespoke, trailing gold cursor that replaces the default browser pointer to enhance immersion.
+- **Vercel Ready**: Pre-configured with `vercel.json` for seamless client-side routing and instant deployments.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🏗️ Perfect Folder Structure
+
+The application is engineered with a highly scalable, enterprise-grade directory structure:
+
+```text
+src/
+├── components/
+│   ├── layout/        # Navbar, Footer, Layout Wrapper
+│   └── ui/            # Reusable UI (Buttons, Section, Preloader, CustomCursor)
+├── pages/             # Route-level components (Home, Menu, Atelier, etc.)
+├── hooks/             # Custom React hooks
+├── context/           # Global state management
+├── services/          # API services and external integrations
+├── utils/             # Helper functions and logic
+├── data/              # Static mock data and content
+├── styles/            # Global stylesheets
+├── animations/        # Animation variants and GSAP utilities
+├── types/             # TypeScript interfaces and type definitions
+├── App.tsx            # Main router and route definitions
+└── main.tsx           # React entry point
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🚀 Getting Started
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### Prerequisites
+Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/krisvasoya/restorant-frontend.git
+   cd restorant-frontend
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
+
+---
+
+## 🌐 Deployment (Vercel)
+
+This project is perfectly configured for Vercel deployment. 
+
+1. Push your code to your GitHub repository.
+2. Import the project in your [Vercel Dashboard](https://vercel.com/new).
+3. Vercel will automatically detect **Vite** and configure the build settings.
+4. Click **Deploy**.
+
+*(The included `vercel.json` ensures that React Router paths resolve correctly without 404 errors).*
+
+---
+
+<div align="center">
+  <p>Designed and built with precision and elegance. 🥂</p>
+</div>
